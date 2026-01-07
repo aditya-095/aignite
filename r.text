@@ -1,0 +1,5 @@
+app.py              # Main Streamlit UI
+agent.py            # LangChain agent and retriever tool
+rag_pipeline.py     # Document processing and FAISS management
+document_loader.py  # Loaders for PDF, DOCX, TXT
+utils.py            # Helpers (system prompt, persist path)

@@ -1,0 +1,16 @@
+﻿EVENT NAME: TechNova 2026 National Hackathon
+EVENT DATE: March 15, 2026
+VENUE: Kurnool Convention Center, Room A-101
+ADDRESS: 123 Tech Road, Kurnool, Andhra Pradesh
+SCHEDULE:
+8:00 AM - Registration opens at Gate 1
+9:00 AM - Opening ceremony
+10:00 AM - Hackathon begins
+ORGANIZER ROLES:
+Event Manager: Priya Sharma (priya@technova.com)
+Venue Coordinator: Rahul Kumar (venue@technova.com)
+Tech Lead: Developer Team
+PARTICIPANT INFO:
+Arrive by 7:45 AM at Gate 1
+Bring laptop and ID badge
+WiFi: TechNova_Guest (password: hack2026)
